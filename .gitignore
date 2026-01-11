@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env/
+yoga_wellness/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# MongoDB local data (if any)
+data/db/
